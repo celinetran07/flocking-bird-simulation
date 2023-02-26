@@ -1,5 +1,3 @@
-# 520-Project-Tran-Tham
+# FlockingProject_Celine_Cathy
 
-This project is a full-stack MERN application with a focus on the visualization of a large dataset of animal shelters on a map, as well as some of the performance considerations.
-
-This project was done in pair programming. Each team member took turns to be the navigator and the driver.
+In this project, we use the Monogame framework to create a simulation of the flocking behavior of birds based on on Craig Reynold’s Boids program (Link: http://www.red3d.com/cwr/boids/)
